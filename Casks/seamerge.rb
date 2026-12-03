@@ -1,6 +1,6 @@
 cask "seamerge" do
-  version "0.10.0"
-  sha256 "364d78b474a9032f660c256eb7522799c9292895917636db4489c4c034254f6b"
+  version "1.0.0"
+  sha256 "62d6e1d7d3b8904f6dfc561d2f66ad98e53e909aff750b8c2bca9ff4fdc85665"
 
   url "https://github.com/cykedev/seamerge/releases/download/v#{version}/Seamerge-#{version}.zip"
   name "Seamerge"
@@ -13,7 +13,7 @@ cask "seamerge" do
   end
 
   auto_updates true
-  depends_on macos: :golden_gate
+  depends_on macos: :tahoe
 
   app "Seamerge.app"
   binary "#{appdir}/Seamerge.app/Contents/Helpers/seamerge"
